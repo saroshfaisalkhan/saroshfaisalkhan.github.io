@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Free online tool to count words, characters, sentences, and paragraphs. Get a quick readability score to improve your writing.">
+    <title>Free Word & Character Counter | Online Writing Tool</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 30px;
+            background: #fff;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        
+        textarea {
+            width: 100%;
+            height: 250px;
+            padding: 20px;
+            border: 2px solid #ddd;
+            border-radius: 10px;
+            font-size: 16px;
+            font-family: inherit;
+            resize: vertical;
+            transition: border-color 0.3s ease;
+        }
+        
+        textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 15px;
+            margin: 25px 0;
+        }
+        
+        .stat-box {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .stat-box h3 {
+            margin: 0;
+            font-size: 14px;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+        
+        .stat-box p {
+            margin: 8px 0 0;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        
+        .ad-slot {
+            background: #f8f9fa;
+            border: 2px dashed #dee2e6;
+            height: 90px;
+            margin: 25px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #6c757d;
+            border-radius: 8px;
+            font-size: 14px;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 25px 0;
+        }
+        
+        .feature {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #95a5a6;
+            font-size: 14px;
+            padding-top: 20px;
+            border-top: 1px solid #ecf0f1;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+                margin: 10px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Ad Slot - Top -->
+        <div class="ad-slot">
+            📢 Advertisement Space - Perfect for Google AdSense
+        </div>
+
+        <h1>📊 Word & Character Counter</h1>
+        <p class="subtitle">Free online tool to count words, characters, sentences, paragraphs and reading time</p>
+
+        <textarea id="textInput" placeholder="Start typing or paste your text here to analyze...">Welcome to your free Word Counter tool! This is a simple and powerful utility for writers, students, and professionals. Just type or paste your text in this area, and you'll get instant statistics about your writing. You can see word count, character count, sentences, paragraphs, and estimated reading time. This tool works completely in your browser - your text is never saved or sent to any server. It's 100% free and privacy-friendly. Enjoy writing!</textarea>
+
+        <div class="stats-grid">
+            <div class="stat-box">
+                <h3>📝 Words</h3>
+                <p id="wordCount">0</p>
+            </div>
+            <div class="stat-box">
+                <h3>🔤 Characters</h3>
+                <p id="charCount">0</p>
+            </div>
+            <div class="stat-box">
+                <h3>📄 Sentences</h3>
+                <p id="sentenceCount">0</p>
+            </div>
+            <div class="stat-box">
+                <h3>📑 Paragraphs</h3>
+                <p id="paragraphCount">0</p>
+            </div>
+            <div class="stat-box">
+                <h3>⏱️ Reading Time</h3>
+                <p id="readingTime">0s</p>
+            </div>
+        </div>
+
+        <!-- Ad Slot - Middle -->
+        <div class="ad-slot">
+            🎯 Advertisement Space - Ideal for affiliate marketing
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <h3>🚀 Instant Results</h3>
+                <p>Get real-time statistics as you type</p>
+            </div>
+            <div class="feature">
+                <h3>🔒 Privacy First</h3>
+                <p>Your text never leaves your browser</p>
+            </div>
+            <div class="feature">
+                <h3>📱 Mobile Friendly</h3>
+                <p>Works perfectly on all devices</p>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2024 Free Word Counter Tool | Built with ❤️ for writers worldwide</p>
+            <p>100% Free | No Registration Required | Works Offline</p>
+        </footer>
+    </div>
+
+    <script>
+        const textInput = document.getElementById('textInput');
+        const wordCount = document.getElementById('wordCount');
+        const charCount = document.getElementById('charCount');
+        const sentenceCount = document.getElementById('sentenceCount');
+        const paragraphCount = document.getElementById('paragraphCount');
+        const readingTime = document.getElementById('readingTime');
+
+        // Initialize with sample text
+        updateStats();
+
+        textInput.addEventListener('input', updateStats);
+
+        function updateStats() {
+            const text = textInput.value;
+            
+            // Character Count (including spaces)
+            charCount.textContent = text.length;
+            
+            // Word Count
+            const words = text.trim() ? text.trim().split(/\s+/) : [];
+            wordCount.textContent = words.length;
+            
+            // Sentence Count
+            const sentences = text.trim() ? text.split(/[.!?]+/).filter(s => s.trim().length > 0) : [];
+            sentenceCount.textContent = sentences.length;
+            
+            // Paragraph Count
+            const paragraphs = text.trim() ? text.split(/\n+/).filter(p => p.trim().length > 0) : [];
+            paragraphCount.textContent = paragraphs.length;
+            
+            // Reading Time
+            const timeInMinutes = Math.ceil(words.length / 200);
+            if (words.length === 0) {
+                readingTime.textContent = '0s';
+            } else if (timeInMinutes < 1) {
+                readingTime.textContent = '< 1m';
+            } else {
+                readingTime.textContent = `${timeInMinutes}m`;
+            }
+        }
+    </script>
+</body>
+</html>
